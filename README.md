@@ -1,0 +1,1 @@
+# osaka-trip0310
